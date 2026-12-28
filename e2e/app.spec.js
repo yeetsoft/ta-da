@@ -5,7 +5,7 @@ const Tada = require('../www/src/tada.js');
 
 const PHOTO = path.join(__dirname, '../www/icons/preview.png');
 const CHART = '#' + Tada.encode({ kid: 'Mia', parent: 'Dad', chores: ['Dishes', 'Homework'] });
-const WEB_URL = 'https://teamralon.github.io/ta-da/';
+const WEB_URL = 'https://yeetsoft.github.io/ta-da/';
 
 /** Stands in for the bridge Capacitor adds to the page inside the iOS app. */
 const asApp = (page) => page.addInitScript(() => {

@@ -4,12 +4,12 @@ Ta-da turns a chore list into a grid of bright tiles. Your kid taps a tile, take
 
 HOW IT WORKS
 • Type your kid's name and up to nine chores
-• Send the link, or open the grid on this device
+• Tap Done to open the grid on this device, or send the link to another one
 • Your kid snaps each chore when it's done
-• They tap Show to walk you through the photos, full screen
+• They tap Show to walk you through the photos, or Send to text you one picture of them all
 
 PRIVATE BY DESIGN
-• Photos never leave the device that took them
+• Photos stay on your device unless you choose to send them
 • Photos clear after an hour
 • No account, no ads, no tracking
 • The app works offline
