@@ -1,10 +1,10 @@
 # Ta-da
 
-Track daily chores by taking pictures. A parent picks the chores; a kid snaps a photo of each one when it's done. Photos stay on the device and clear after an hour.
+Track daily chores by taking pictures. A parent picks the chores; a kid snaps a photo of each one when it's done. Photos stay on the device unless someone sends them, and clear after an hour.
 
 One web app in `www/`, two ways to run it:
 
-- **Website (PWA):** https://teamralon.github.io/ta-da/, deployed from `main`. Installable, works offline.
+- **Website (PWA):** https://yeetsoft.github.io/ta-da/, deployed from `main`. Installable, works offline.
 - **iOS app:** the same files in a [Capacitor](https://capacitorjs.com) shell in `ios/`.
 
 ## Develop
@@ -27,7 +27,7 @@ Needs Ruby 3.2 or later. First time only:
 
 ```bash
 bundle install
-scripts/setup-secrets.sh ~/Repos/glasshole   # copies signing secrets to fastlane/.env (gitignored)
+cp fastlane/.env.template fastlane/.env      # then fill in the YeetSoft signing secrets (gitignored)
 bundle exec fastlane create_app              # creates the app record; asks for an Apple ID code
 ```
 

@@ -1,8 +1,9 @@
 No account is needed.
 
-1. On the first screen, tap "Open on this device".
+1. On the first screen, tap "Done" to open the chore grid on this device.
 2. Tap any chore to take a photo with the camera.
-3. Tap "Show" to see the photos, and a photo to see it full screen.
-4. Tap "Edit chores" to return to the first screen.
+3. Tap the button that starts with "Show" to see the photos, and a photo to see it full screen.
+4. Tap the button that starts with "Send" to share one picture of the chores from the iOS share sheet.
+5. Tap the gear at the top right to change the chores.
 
-"Send the link" shares the same chart as a web link, for a child on another device. Photos are stored only on the device and clear after an hour.
+"Send link" on the first screen shares the same chart as a web link, for a child on another device. Photos stay on the device unless someone taps "Send" and chooses who gets the picture. They clear after an hour. We never receive them.

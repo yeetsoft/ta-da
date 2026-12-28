@@ -6,22 +6,22 @@
 'use strict';
 
 // BEGIN offline
-const CACHE = 'tada-838a2dd4d480';
+const CACHE = 'tada-edc1a4b60b3e';
 const FILES = {
   'icons/icon-180.png': '42551c9f60d07ef270190c04d76224436a838c53d83ce931134f28224b53e98e',
   'icons/icon-192.png': 'cb8df0350caa1585c81330ed0affc6b0810ee8408dded096b54a434c825fada6',
   'icons/icon-512.png': 'fddcbf87fddfd11acdc51fcf39cc87dcc3f7aea0e25a73894e6519cebf09ee20',
   'icons/icon-maskable-512.png': 'fddcbf87fddfd11acdc51fcf39cc87dcc3f7aea0e25a73894e6519cebf09ee20',
   'icons/preview.png': '94d60d3b86d64c6fcb0a1933eb2250f5ba0093295b2ddb237695cffec7410f3b',
-  'index.html': '0eb16f5932d3e0462da6f549982f6de208652140a4c3205d1055a946419dac8d',
+  'index.html': 'b9fa0a0c37e97e1698c687b4e960b48fbd995acedf433b1f05b518cecf83b7f3',
   'manifest.webmanifest': '985515d4f98fe47e35403eeffb0abeb42a28369cff5d12b6743f59b366dfc80a',
-  'privacy.html': '0890ec2db53a780827514a20da582986f3073305ceeb594b819d2af2b89dd415',
-  'src/app.js': '156fb5a0cdc486bb5776d0398c33b7dc599a199a4fcdd94a9469cbd48be56a86',
+  'privacy.html': '1b450b06ef951243e76a5f03ee4dfb8966703f48326a645d4d8138b1d4452890',
+  'src/app.js': 'd5c7bf83dd07be1cc428f7f2a7ef47229f816b61e047db5b8910ea592ca9f388',
   'src/photo.js': '368c79945f7090be272d7b364487056e6c65f121c233f2ee0a96501bfcb8a5de',
   'src/picture.js': '3a2927c53dcd19d67aedb73a7ab7e3fc01e166bd063e8b28e1c57a1def65be67',
   'src/store.js': '04d35c31ad1742f477fc7b4df0120b2a2681316d1df4972ea487d9880c280e87',
   'src/tada.js': 'c5e6dfd9193a66743ef8a198b516d4b05886e1e28227249432c141abcf7c2959',
-  'support.html': '623f4beb2bc3943afae51e195dcb5f71ed67beca4bc06c323c9ec664aa7b57ff',
+  'support.html': '235dae86101825460c3a3807ef3e78606dbd33e3c0bc9a724d06037e8cb9bc75',
 };
 // END offline
 

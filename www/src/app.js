@@ -9,7 +9,7 @@
 
   // The iOS app runs this same page at capacitor://localhost, an address nobody
   // else can open, so the links it makes point at the website.
-  const WEB_URL = 'https://teamralon.github.io/ta-da/';
+  const WEB_URL = 'https://yeetsoft.github.io/ta-da/';
   const NATIVE = !!window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' &&
     window.Capacitor.isNativePlatform();
 
